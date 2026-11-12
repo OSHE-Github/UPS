@@ -17199,7 +17199,7 @@
 		(property "Reference" "D2"
 			(at 0 -3 270)
 			(layer "F.SilkS")
-			(uuid "d5de7649-df08-499f-b7cb-8c4d4544b80d")
+			(uuid "56102855-d0d9-4e91-bd80-5db4f7624eec")
 			(effects
 				(font
 					(size 1 1)
@@ -17210,7 +17210,7 @@
 		(property "Value" "6V"
 			(at 0 3 270)
 			(layer "F.Fab")
-			(uuid "bf2342d2-be27-4588-ab98-93669aba4896")
+			(uuid "e5fc8e0d-d250-4907-b0c2-a7985a5e2cdf")
 			(effects
 				(font
 					(size 1 1)
@@ -17223,7 +17223,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4cb7e904-8b7a-4703-a161-3af3538d604c")
+			(uuid "0e27bccc-5229-41f5-948f-7806ac574aa0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17236,7 +17236,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b7886d69-de25-4327-ac9c-a7fb8db2d0a0")
+			(uuid "09165bbb-6adc-48f7-b0fe-27006f186ea0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -84629,25 +84629,6 @@
 		(uuid "170dfb4b-f434-4c2b-aa75-ad083c3f31a2")
 		(members "19a12750-7eb4-488f-97fe-f827f1f44c1a" "30dced94-2375-4c9c-9224-a85edae05655"
 			"5809941d-1e2b-4675-8837-6e8ed37cce7e" "c809d2fb-4c68-488b-a922-c552ba9505df"
-		)
-	)
-	(group "05 USB output stage"
-		(uuid "97eee481-9cfe-44c7-95d0-b630766500f3")
-		(members "04290575-e176-4c75-baaa-8dce2f222daf" "0af9aafa-5f60-43e1-a96f-fe399a4cd315"
-			"0df70704-885c-4393-a919-8571fce47cb0" "14cd1b9f-e511-4dd2-8f28-bd8f719ccec0"
-			"22019fd2-aafb-4a15-bb50-0c205359b871" "2aa21809-ee2f-4a5c-a39b-1cbdfc15f37e"
-			"35895078-6495-47ad-9a7c-e2facef88cba" "4f9d28fe-0e29-48f2-876d-0a28248c45bf"
-			"523214dd-0586-48be-b2be-34645362fcb9" "549cdb9c-b9ab-42a5-92cb-63842d568cb6"
-			"58d75b53-7ba7-4b5f-9ed7-8844835d4a41" "5e6eab85-a7ad-4fa1-a523-c1fa1b9a7d61"
-			"756ec45f-ba09-4ce6-8948-5efe6d79ec1d" "7b648644-4101-4f51-92c3-c47217789ee5"
-			"7c5ae84d-f326-494b-900d-194f7ffd9935" "89739702-906d-4b21-b0cc-2aef2cb4f3fc"
-			"a0b8cc9c-b335-40e6-a5be-3fee606befbb" "a3669746-be15-4ca2-b2fe-228b072e25dc"
-			"a6e01b9e-81c5-4850-a900-43039184f4aa" "b8e4101b-5864-4d16-bb2f-001b50b410a4"
-			"b91f2cf1-11f9-4623-bf35-d670583e2f16" "ba4828ab-d5ac-48d0-815a-7a1d4cb8df4c"
-			"c36415a0-9918-4276-895c-0997761779c4" "c8829407-ec68-4632-9e0e-e63fc2ee997c"
-			"d20f23c2-7d2c-4ce5-a33f-53b0deb84383" "d8c0be49-5427-4f43-9467-a8368c8998e4"
-			"dadf74a2-68fb-4dc6-9a11-9043b35269be" "e299f9b6-df2c-409a-a334-9a48435f74fa"
-			"ee520e83-259d-4b14-bf45-ab98731d4b41"
 		)
 	)
 	(group "06 Controller and interfaces"
