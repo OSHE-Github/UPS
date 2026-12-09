@@ -1236,6 +1236,12 @@
 		(uuid "1657c119-b394-4fbd-adea-303837721fdf")
 	)
 	(junction
+		(at 83.82 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d62deb6-2f5f-4cff-8d8e-a74236c1f6b2")
+	)
+	(junction
 		(at 63.5 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1290,6 +1296,12 @@
 		(uuid "8e73d912-8732-4f4c-898c-d647391e6fb5")
 	)
 	(junction
+		(at 74.93 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91ecf854-e4bb-4671-818e-d5b0a303839f")
+	)
+	(junction
 		(at 63.5 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1330,12 +1342,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eaeec47d-94a5-4f6d-aaf9-3caaed9bc1aa")
-	)
-	(junction
-		(at 124.46 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f65ae8cb-dfe5-47da-87e1-a4349ed279d2")
 	)
 	(wire
 		(pts
@@ -1639,6 +1645,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 67.31) (xy 74.93 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e92e309-e788-4c24-b025-2ada5bba2a39")
+	)
+	(wire
+		(pts
 			(xy 167.64 91.44) (xy 162.56 91.44)
 		)
 		(stroke
@@ -1709,16 +1725,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 59.69) (xy 124.46 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfa720cf-dd8d-4ddf-a347-e4addd7c6804")
-	)
-	(wire
-		(pts
 			(xy 123.19 78.74) (xy 123.19 77.47)
 		)
 		(stroke
@@ -1756,6 +1762,16 @@
 			(type default)
 		)
 		(uuid "d306b7f1-2100-403e-bd22-1e6ff9e13c16")
+	)
+	(wire
+		(pts
+			(xy 74.93 67.31) (xy 83.82 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5e0cbda-4942-49de-a358-0c475650708d")
 	)
 	(wire
 		(pts
@@ -1799,7 +1815,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 52.07) (xy 74.93 72.39)
+			(xy 74.93 52.07) (xy 74.93 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1846,26 +1862,6 @@
 			(type default)
 		)
 		(uuid "f8858c99-2e64-4bb5-b897-73d36ceb565e")
-	)
-	(label "Vcc"
-		(at 124.46 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9d93feb7-28a0-4286-bc5c-91ec626d13a7")
-	)
-	(label "Vcc"
-		(at 83.82 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa4ab2df-0ee3-4ea1-9a1b-ed26dd976063")
 	)
 	(global_label "GND"
 		(shape input)
