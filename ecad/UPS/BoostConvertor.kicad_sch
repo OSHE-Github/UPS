@@ -1236,12 +1236,6 @@
 		(uuid "1657c119-b394-4fbd-adea-303837721fdf")
 	)
 	(junction
-		(at 83.82 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d62deb6-2f5f-4cff-8d8e-a74236c1f6b2")
-	)
-	(junction
 		(at 63.5 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1765,7 +1759,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 67.31) (xy 83.82 67.31)
+			(xy 74.93 67.31) (xy 87.63 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1782,16 +1776,6 @@
 			(type default)
 		)
 		(uuid "d63f2c3c-797f-4b5e-a43f-8bb0c871086d")
-	)
-	(wire
-		(pts
-			(xy 83.82 67.31) (xy 87.63 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e257ee77-e1d9-461c-a09e-452b7ab4ac5c")
 	)
 	(wire
 		(pts
@@ -2420,90 +2404,6 @@
 			(project "UPS"
 				(path "/9d92b60a-4a6b-449c-b462-cab19e69d38c/66173f08-558e-4192-bd35-ba55c00529e3"
 					(reference "R38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 83.82 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1908618e-d770-46ea-ba06-2c070edb54ef")
-		(property "Reference" "TP4"
-			(at 86.36 64.0079 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Enable"
-			(at 84.582 61.214 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 88.9 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 83.82 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a048ca77-89ef-4902-b1f0-4d1f5ee91115")
-		)
-		(instances
-			(project "BoostConvertor"
-				(path "/88bd6fb1-4e06-4886-ab3d-9bc9521a3d03"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-			(project "UPS"
-				(path "/9d92b60a-4a6b-449c-b462-cab19e69d38c/66173f08-558e-4192-bd35-ba55c00529e3"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
